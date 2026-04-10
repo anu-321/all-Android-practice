@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    tools:context=".MainActivity"
+   android:orientation="vertical">
+
+
+    <Button
+        android:id="@+id/btnPlaySound"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="PlaySound" />
+
+    <Button
+        android:id="@+id/btnPreference"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Preference" />
+
+    <Button
+        android:id="@+id/btnPlayVideo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="PlayVideo" />
+
+    <Button
+        android:id="@+id/btnLoadImage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="LoadImage" />
+
+    <Button
+        android:id="@+id/btnReadTextFile"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Read Text File" />
+
+
+
+
+
+</LinearLayout>
